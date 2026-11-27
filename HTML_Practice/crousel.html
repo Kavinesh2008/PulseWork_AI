@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: black;
+        }
+        *{
+            padding: 0;
+            margin: 0;
+            object-fit: cover;
+        }
+        .frame{
+            height: 700px;
+            width: 100%;
+            background-color: yellow;
+            overflow: hidden;
+        }
+        .parent{
+            height: 100%;
+            width: 500%;
+            background-color: teal;
+            display: flex;
+            /* margin-left: 0%; */
+        }
+        .banner{
+            height:100%;
+            width:20%;
+            background-color: aquamarine;
+            font-size: 50px;
+        }
+        img{
+            height: 100%;
+            width: 100%;
+            object-fit: cover;
+        }
+    </style>
+</head>
+<body>
+    <div class="frame"> 
+        <div class="parent" id="parent">
+            <div class="banner">
+                <img src="https://images.pexels.com/photos/2077519/pexels-photo-2077519.jpeg?_gl=1*8ut500*_ga*MjA3NTk2ODkyNC4xNzk1Njg2MjYy*_ga_8JE65Q40S6*czE3OTU2ODYyNjEkbzEkZzEkdDE3OTU2ODY0NjQkajYwJGwwJGgw" alt="">
+            </div>
+            <div class="banner">
+                <img src="https://images.pexels.com/photos/30716179/pexels-photo-30716179.jpeg?_gl=1*1h1q78q*_ga*MjA3NTk2ODkyNC4xNzk1Njg2MjYy*_ga_8JE65Q40S6*czE3OTU2ODYyNjEkbzEkZzEkdDE3OTU2ODY2MzYkajM0JGwwJGgw" alt="">
+            </div>
+            <div class="banner">
+                <img src="https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg" alt="">
+            </div>
+            <div class="banner">
+                <img src="https://images.pexels.com/photos/36035883/pexels-photo-36035883.jpeg" alt="">
+            </div>
+           <div class="banner">
+                <img src="https://images.pexels.com/photos/2077519/pexels-photo-2077519.jpeg?_gl=1*8ut500*_ga*MjA3NTk2ODkyNC4xNzk1Njg2MjYy*_ga_8JE65Q40S6*czE3OTU2ODYyNjEkbzEkZzEkdDE3OTU2ODY0NjQkajYwJGwwJGgw" alt="">
+            </div>
+        </div>
+    </div>
+    <script src="./crousel.js"></script>
+</body>
+</html>

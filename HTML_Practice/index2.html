@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Kavin</h1>
+    <script>
+        // function greet(name,age=18)
+        // {
+        //     console.log(name,age);
+        // }
+        // greet("Kavin",45);
+        //Types of Function
+        //1. Ananomous Function/Nameless Function
+        // let fun = function ()
+        // {
+        //     console.log("Iam a Nameless Function");
+        //     return 'a';
+        // }
+        //console.log(fun);
+        //console.log(fun());
+        // fun();
+        //Arrow Function- Simple and shortcut way to define a function
+        // let a = ()=>{console.log("Iam an arrow function")};
+        // a();
+    //     let arr = [33,44,55,66,77,88,"Kavin"];
+    //     for(i=0;i<arr.length;i++)
+    // {
+    //     console.log(arr[i]);
+    // }
+    // for(val of arr)
+    // {
+    //     console.log(val);
+    // }
+    //Objects : container which stores collections of key value pair, Reffering a single entity
+    // let car = {
+    //     name:"Rolls Royce Phantom",
+    //     price:"9 cr",
+    //     color:"orange"
+    // }
+    // let p = "price";
+    // console.log(car.name);
+    // console.log(car["color"]);
+    // console.log(car.p);//search p-property
+    // console.log(car[p]);
+    //AOB - Container , collection of objects of similar structure
+    let shinchan = [
+    {name:"Himawari",age:2,power:"Shiny"},
+    {name:"Heroshi",age:35,power:"Socks"},
+    {name:"Bowchan",age:5,power:"Nose"}
+    ];
+    // for(i=0;i<shinchan.length;i++)
+    // {
+    //     console.log(shinchan[i].name);
+    // }
+    // for(val of shinchan)
+    // {
+    //     console.log(val.name);
+    // }
+    // shinchan.forEach((element,index,array)=>{
+    //     console.log(element.name,element["power"]);
+    // })
+    // shinchan.forEach((element,index,array)=>{
+    //     console.log(index);
+    // })
+    // shinchan.forEach((element,index,array)=>{
+    //     console.log(array);
+    // })
+    let maps1 = shinchan.forEach((element,index,array)=>{
+        console.log(element.name);
+        return element.age*2;
+    })
+    console.log(maps1);
+    let maps = shinchan.map((element,index,array)=>{
+        console.log(element.name);
+        return element.age*2;
+    })
+    // shinchan.map((element,index,array)=>{
+    //     console.log(index);
+    // })
+    // shinchan.map((element,index,array)=>{
+    //     console.log(array);
+    // })
+    console.log(maps);
+    </script>
+</body>
+</html>
