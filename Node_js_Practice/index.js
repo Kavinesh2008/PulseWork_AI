@@ -41,5 +41,17 @@
 // let del = fs.unlinkSync("Avengers.txt");
 // console.log(del);
 
-const os = require('os');
-console.log(os.tmpdir());
+// const os = require('os');
+// console.log(os.tmpdir());
+
+//find and filter
+// let a = [66,33,44,55,987,44];
+// let b = a.filter((e)=>{
+//     return e==44;
+// })
+// console.log(b);
+
+//slice
+let a = [66,33,44,44,55,44,987];
+a.splice(2,1,18,19,20);
+console.log(a);
