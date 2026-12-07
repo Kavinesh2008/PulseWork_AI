@@ -1,0 +1,4 @@
+
+Decide the number of components or roles
+Routes want to created
+What do you want to show to the website
