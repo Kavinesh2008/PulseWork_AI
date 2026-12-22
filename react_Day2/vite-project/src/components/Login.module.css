@@ -1,0 +1,348 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+.pageWrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #eef4f2;
+  padding: 24px;
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  box-sizing: border-box;
+}
+
+.pageWrapper *,
+.pageWrapper *::before,
+.pageWrapper *::after {
+  box-sizing: border-box;
+}
+
+.authCard {
+  display: flex;
+  width: 100%;
+  max-width: 1020px;
+  min-height: 620px;
+  background: #ffffff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.08);
+}
+
+/* --- Left Panel: Login Form --- */
+.leftPanel {
+  flex: 1;
+  padding: 40px 56px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  background: #ffffff;
+}
+
+.topWatermark {
+  position: absolute;
+  top: -12px;
+  left: -12px;
+  width: 140px;
+  height: 140px;
+  color: #10b981;
+  opacity: 0.14;
+  pointer-events: none;
+}
+
+.formContainer {
+  max-width: 360px;
+  width: 100%;
+  margin: auto;
+  z-index: 1;
+}
+
+.title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0 0 8px 0;
+  letter-spacing: -0.02em;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #64748b;
+  margin: 0 0 32px 0;
+}
+
+.formGroup {
+  margin-bottom: 18px;
+}
+
+.label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: #334155;
+  margin-bottom: 8px;
+}
+
+.inputWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input {
+  width: 100%;
+  padding: 12px 14px;
+  font-size: 14px;
+  font-family: inherit;
+  color: #0f172a;
+  background-color: #f8fafc;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 10px;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.inputWithIcon {
+  padding-right: 40px;
+}
+
+.input::placeholder {
+  color: #94a3b8;
+}
+
+.input:focus {
+  background-color: #ffffff;
+  border-color: #10b981;
+  box-shadow: 0 0 0 3.5px rgba(16, 185, 129, 0.14);
+}
+
+.inputIcon {
+  position: absolute;
+  right: 14px;
+  color: #94a3b8;
+  display: flex;
+  align-items: center;
+  pointer-events: none;
+}
+
+.errorText {
+  font-size: 12px;
+  font-weight: 500;
+  color: #ef4444;
+  margin: 6px 0 0 0;
+  min-height: 16px;
+}
+
+.submitBtn {
+  width: 100%;
+  margin-top: 10px;
+  padding: 13px;
+  font-size: 15px;
+  font-weight: 600;
+  font-family: inherit;
+  color: #ffffff;
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.2s ease;
+  box-shadow: 0 6px 18px rgba(16, 185, 129, 0.28);
+}
+
+.submitBtn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 22px rgba(16, 185, 129, 0.36);
+}
+
+.submitBtn:active {
+  transform: translateY(0);
+}
+
+.brandFooter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 20px;
+  font-weight: 700;
+  color: #059669;
+  letter-spacing: -0.02em;
+  margin-top: 24px;
+}
+
+/* --- Right Panel: Nutrify Showcase --- */
+.rightPanel {
+  flex: 1.08;
+  background: linear-gradient(145deg, #10b981 0%, #047857 100%);
+  padding: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.bgRings {
+  position: absolute;
+  inset: 0;
+  opacity: 0.14;
+  pointer-events: none;
+}
+
+.showcaseFrame {
+  width: 100%;
+  max-width: 410px;
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 24px;
+  padding: 28px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  z-index: 1;
+}
+
+.cardsTopRow {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 14px;
+  align-items: start;
+}
+
+.widgetCard {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 18px;
+  box-shadow: 0 14px 30px rgba(4, 120, 87, 0.22);
+}
+
+.widgetCardOffset {
+  margin-top: 28px;
+  text-align: center;
+}
+
+.widgetTitle {
+  font-size: 13px;
+  font-weight: 700;
+  color: #1e293b;
+  margin: 0 0 14px 0;
+}
+
+.ringWrapper {
+  position: relative;
+  width: 104px;
+  height: 104px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ringValue {
+  position: absolute;
+  font-size: 20px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.donutStat {
+  margin-top: 12px;
+  font-size: 15px;
+  font-weight: 700;
+  color: #0f172a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.statBadge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #dcfce7;
+  color: #16a34a;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.donutSub {
+  font-size: 11px;
+  color: #64748b;
+  margin-top: 2px;
+}
+
+.miniRingsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  text-align: center;
+}
+
+.miniRingItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.miniRingBox {
+  position: relative;
+  width: 58px;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.miniRingVal {
+  position: absolute;
+  font-size: 11px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.miniRingLabel {
+  font-size: 10px;
+  font-weight: 500;
+  color: #64748b;
+  margin-top: 6px;
+}
+
+.showcaseCaption {
+  text-align: center;
+  color: #ffffff;
+  margin-top: 6px;
+}
+
+.showcaseCaption h3 {
+  font-size: 17px;
+  font-weight: 700;
+  margin: 0 0 6px 0;
+}
+
+.showcaseCaption p {
+  font-size: 12px;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.85);
+  margin: 0;
+}
+
+/* --- Responsive Design --- */
+@media (max-width: 860px) {
+  .authCard {
+    flex-direction: column;
+    max-width: 480px;
+  }
+
+  .rightPanel {
+    display: none;
+  }
+
+  .leftPanel {
+    padding: 40px 28px;
+  }
+}

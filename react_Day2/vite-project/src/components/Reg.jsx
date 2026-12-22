@@ -20,6 +20,7 @@ function Reg()
 
     return(
         <>
+        <h1>Register</h1>
             <form onSubmit={handleSubmit(registerUser)}>
                 <input type="text" placeholder="Enter name" {...register("name")}/>
                 <p>{errors.name?.message}</p>
